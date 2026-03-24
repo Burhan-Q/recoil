@@ -1,5 +1,17 @@
 # Recoil &middot; [![Yarn Test](https://github.com/voxel51/recoil/actions/workflows/yarn-test.yml/badge.svg)](https://github.com/voxel51/recoil/actions/workflows/yarn-test.yml) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/facebookexperimental/Recoil/blob/main/LICENSE)
 
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white)](https://discord.gg/fiftyone-community)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-purple?style=flat&logo=huggingface)](https://huggingface.co/Voxel51)
+[![Voxel51 Blog](https://img.shields.io/badge/Voxel51_Blog-ff6d04?style=flat)](https://voxel51.com/blog)
+[![Newsletter](https://img.shields.io/badge/Newsletter-BE5B25?logo=mail.ru&logoColor=white)](https://share.hsforms.com/1zpJ60ggaQtOoVeBqIZdaaA2ykyk)
+[![LinkedIn](https://img.shields.io/badge/In-white?style=flat&label=Linked&labelColor=blue)](https://www.linkedin.com/company/voxel51)
+[![Twitter](https://img.shields.io/badge/Twitter-000000?logo=x&logoColor=white)](https://x.com/voxel51)
+[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/voxel51)
+
+</div>
+
 Recoil is an experimental state management framework for React.
 
 Website: https://recoiljs.org
@@ -19,16 +31,13 @@ This workspace uses a fork of Recoil and targets React 19.
 
 Documentation: https://recoiljs.org/docs/introduction/core-concepts
 
-
 API Reference: https://recoiljs.org/docs/api-reference/core/RecoilRoot
-
 
 Tutorials: https://recoiljs.org/resources
 
 ## Installation
 
 The Recoil package lives in [npm](https://www.npmjs.com/get-npm).  Please see the [installation guide](https://recoiljs.org/docs/introduction/installation)
-
 
 To install the latest stable version, run the following command:
 
